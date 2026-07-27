@@ -1,11 +1,10 @@
-import { HeroSection } from "@/components/hero-section";
+import type { Metadata } from "next";
+import { NeuralLabsLanding } from "@/components/neural-labs/neural-labs-landing";
+
+export const metadata: Metadata = {
+  title: "NEURAL_LABS | Portfolio",
+};
 
 export default function Home() {
-  return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-black p-4 sm:p-8">
-      <div className="w-full max-w-6xl">
-        <HeroSection />
-      </div>
-    </main>
-  );
+  return <NeuralLabsLanding />;
 }
