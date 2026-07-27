@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import { ShaderBackground } from '@/components/neural-labs/shader-background'
+import { CardSpotlight } from '@/components/ui/card-spotlight'
 
 const STACK_ITEMS = [
   { icon: 'terminal', label: 'Python' },
@@ -217,36 +218,36 @@ export function NeuralLabsLanding() {
             SYSTEM_PROFILE
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-            <div className="glass-card p-10 rounded-lg reveal h-full" style={{ transitionDelay: '100ms' }}>
-              <div className="mb-6 text-primary">
+            <CardSpotlight className="reveal h-full" style={{ transitionDelay: '100ms' }}>
+              <div className="relative z-20 mb-6 text-primary">
                 <span className="material-symbols-outlined text-5xl">school</span>
               </div>
-              <h3 className="font-headline-lg text-2xl mb-4">Education</h3>
-              <p className="text-on-surface-variant leading-relaxed">
+              <h3 className="relative z-20 font-headline-lg text-2xl mb-4 text-white">Education</h3>
+              <p className="relative z-20 text-neutral-300 leading-relaxed">
                 M.S. in Machine Learning from Stanford University. Focused on deep neural networks and
                 cognitive computational modeling. High-fidelity research in transformer architectures.
               </p>
-            </div>
-            <div className="glass-card p-10 rounded-lg reveal h-full" style={{ transitionDelay: '300ms' }}>
-              <div className="mb-6 text-primary">
+            </CardSpotlight>
+            <CardSpotlight className="reveal h-full" style={{ transitionDelay: '300ms' }}>
+              <div className="relative z-20 mb-6 text-primary">
                 <span className="material-symbols-outlined text-5xl">psychology</span>
               </div>
-              <h3 className="font-headline-lg text-2xl mb-4">Interests</h3>
-              <p className="text-on-surface-variant leading-relaxed">
+              <h3 className="relative z-20 font-headline-lg text-2xl mb-4 text-white">Interests</h3>
+              <p className="relative z-20 text-neutral-300 leading-relaxed">
                 Passionate about Generative AI, Large Language Models, and Reinforcement Learning.
                 Obsessed with the intersection of human psychology and artificial consciousness.
               </p>
-            </div>
-            <div className="glass-card p-10 rounded-lg reveal h-full" style={{ transitionDelay: '500ms' }}>
-              <div className="mb-6 text-primary">
+            </CardSpotlight>
+            <CardSpotlight className="reveal h-full" style={{ transitionDelay: '500ms' }}>
+              <div className="relative z-20 mb-6 text-primary">
                 <span className="material-symbols-outlined text-5xl">rocket_launch</span>
               </div>
-              <h3 className="font-headline-lg text-2xl mb-4">Goals</h3>
-              <p className="text-on-surface-variant leading-relaxed">
+              <h3 className="relative z-20 font-headline-lg text-2xl mb-4 text-white">Goals</h3>
+              <p className="relative z-20 text-neutral-300 leading-relaxed">
                 Architecting the next generation of autonomous systems that bridge the gap between data
                 and intuition. Aiming for AGI alignment and ethical deployment of intelligent agents.
               </p>
-            </div>
+            </CardSpotlight>
           </div>
         </section>
 
